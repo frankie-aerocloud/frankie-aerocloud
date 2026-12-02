@@ -96,16 +96,16 @@ A cloud-native operations platform for airports. Three products, one mission:
 ```
 ╔══════════════════════════════════════════════════════════════════════╗
 ║       ✈   L I V E   G L O B A L   F L I G H T   R A D A R   ✈        ║
-║                         2026-12-01 14:57 UTC                         ║
+║                         2026-12-02 13:00 UTC                         ║
 ╠══════════════════════════════════════════════════════════════════════╣
-║ Aircraft tracked worldwide .................................. 11,125 ║
-║   └── currently airborne .................................... 10,028 ║
-║   └── on the ground (taxi / parked) .......................... 1,097 ║
+║ Aircraft tracked worldwide ................................... 8,423 ║
+║   └── currently airborne ..................................... 7,440 ║
+║   └── on the ground (taxi / parked) ............................ 983 ║
 ║                                                                      ║
-║ Average cruise altitude .................................. 21,060 ft ║
-║ Average ground speed ....................................... 315 kts ║
-║ Highest flight (DHXCF) .................................. 123,000 ft ║
-║ Fastest flight (FIN154) .................................. 4,518 kts ║
+║ Average cruise altitude .................................. 22,861 ft ║
+║ Average ground speed ....................................... 343 kts ║
+║ Highest flight (ABK308) .................................. 88,400 ft ║
+║ Fastest flight (ETD11B) .................................. 3,629 kts ║
 ╚══════════════════════════════════════════════════════════════════════╝
 ```
 
@@ -115,22 +115,22 @@ A cloud-native operations platform for airports. Three products, one mission:
 
 | # | Country of registration | Aircraft aloft |
 |:---:|:---|---:|
-| 1 | United States | 5,540 |
-| 2 | Canada | 373 |
-| 3 | United Kingdom | 310 |
-| 4 | China | 268 |
-| 5 | Turkey | 244 |
-| 6 | Germany | 236 |
-| 7 | United Arab Emirates | 194 |
-| 8 | Ireland | 175 |
+| 1 | United States | 2,766 |
+| 2 | China | 363 |
+| 3 | United Kingdom | 353 |
+| 4 | Germany | 283 |
+| 5 | Turkey | 226 |
+| 6 | India | 185 |
+| 7 | France | 183 |
+| 8 | Brazil | 183 |
 
-### 🛫  Today's Featured Hub — `FRA` · Frankfurt
+### 🛫  Today's Featured Hub — `ATL` · Atlanta
 
-> _Europe's freight king and Lufthansa's fortress hub._
+> _Busiest airport on Earth - 100M+ passengers a year pass through._
 
 > Hubs at this scale are exactly where AeroCloud's **Airport Operations System** and **Passenger Flow Monitoring** earn their keep — every flight here is a small symphony of stands, gates, baggage belts, immigration desks, and people.
 
-<sub>📡 Last transmission: <b>2026-12-01 14:57 UTC</b> &nbsp;·&nbsp; Source: <a href="https://opensky-network.org">OpenSky Network</a> (free, no API key) &nbsp;·&nbsp; Refreshed every 3 h by GitHub Actions.</sub>
+<sub>📡 Last transmission: <b>2026-12-02 13:00 UTC</b> &nbsp;·&nbsp; Source: <a href="https://opensky-network.org">OpenSky Network</a> (free, no API key) &nbsp;·&nbsp; Refreshed every 3 h by GitHub Actions.</sub>
 <!-- FLIGHT-DATA:END -->
 
 <details>
