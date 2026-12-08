@@ -96,16 +96,16 @@ A cloud-native operations platform for airports. Three products, one mission:
 ```
 ╔══════════════════════════════════════════════════════════════════════╗
 ║       ✈   L I V E   G L O B A L   F L I G H T   R A D A R   ✈        ║
-║                         2026-12-07 12:50 UTC                         ║
+║                         2026-12-08 04:03 UTC                         ║
 ╠══════════════════════════════════════════════════════════════════════╣
-║ Aircraft tracked worldwide ................................... 8,348 ║
-║   └── currently airborne ..................................... 7,400 ║
-║   └── on the ground (taxi / parked) ............................ 948 ║
+║ Aircraft tracked worldwide ................................... 6,651 ║
+║   └── currently airborne ..................................... 5,844 ║
+║   └── on the ground (taxi / parked) ............................ 807 ║
 ║                                                                      ║
-║ Average cruise altitude .................................. 24,341 ft ║
-║ Average ground speed ....................................... 357 kts ║
-║ Highest flight (DTR1842) ................................ 101,600 ft ║
-║ Fastest flight (RYR6VT) .................................. 2,768 kts ║
+║ Average cruise altitude .................................. 24,215 ft ║
+║ Average ground speed ....................................... 365 kts ║
+║ Highest flight (DAL1154) ................................ 115,600 ft ║
+║ Fastest flight (FIN146) .................................. 4,490 kts ║
 ╚══════════════════════════════════════════════════════════════════════╝
 ```
 
@@ -115,22 +115,22 @@ A cloud-native operations platform for airports. Three products, one mission:
 
 | # | Country of registration | Aircraft aloft |
 |:---:|:---|---:|
-| 1 | United States | 2,445 |
-| 2 | United Kingdom | 452 |
-| 3 | China | 380 |
-| 4 | Ireland | 256 |
-| 5 | Germany | 252 |
-| 6 | Turkey | 227 |
-| 7 | Malta | 222 |
-| 8 | Spain | 184 |
+| 1 | United States | 2,894 |
+| 2 | China | 344 |
+| 3 | Australia | 318 |
+| 4 | Canada | 209 |
+| 5 | India | 197 |
+| 6 | Japan | 164 |
+| 7 | United Arab Emirates | 121 |
+| 8 | Republic of Korea | 114 |
 
-### 🛫  Today's Featured Hub — `CDG` · Paris CDG
+### 🛫  Today's Featured Hub — `ORD` · Chicago O'Hare
 
-> _Europe's second-busiest. Terminal 1 is a brutalist concrete donut._
+> _Eight runways. The original mega-hub._
 
 > Hubs at this scale are exactly where AeroCloud's **Airport Operations System** and **Passenger Flow Monitoring** earn their keep — every flight here is a small symphony of stands, gates, baggage belts, immigration desks, and people.
 
-<sub>📡 Last transmission: <b>2026-12-07 12:50 UTC</b> &nbsp;·&nbsp; Source: <a href="https://opensky-network.org">OpenSky Network</a> (free, no API key) &nbsp;·&nbsp; Refreshed every 3 h by GitHub Actions.</sub>
+<sub>📡 Last transmission: <b>2026-12-08 04:03 UTC</b> &nbsp;·&nbsp; Source: <a href="https://opensky-network.org">OpenSky Network</a> (free, no API key) &nbsp;·&nbsp; Refreshed every 3 h by GitHub Actions.</sub>
 <!-- FLIGHT-DATA:END -->
 
 <details>
