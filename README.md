@@ -96,16 +96,16 @@ A cloud-native operations platform for airports. Three products, one mission:
 ```
 ╔══════════════════════════════════════════════════════════════════════╗
 ║       ✈   L I V E   G L O B A L   F L I G H T   R A D A R   ✈        ║
-║                         2026-12-23 09:40 UTC                         ║
+║                         2026-12-23 18:47 UTC                         ║
 ╠══════════════════════════════════════════════════════════════════════╣
-║ Aircraft tracked worldwide ................................... 6,721 ║
-║   └── currently airborne ..................................... 5,929 ║
-║   └── on the ground (taxi / parked) ............................ 792 ║
+║ Aircraft tracked worldwide .................................. 10,567 ║
+║   └── currently airborne ..................................... 9,349 ║
+║   └── on the ground (taxi / parked) .......................... 1,218 ║
 ║                                                                      ║
-║ Average cruise altitude .................................. 25,951 ft ║
-║ Average ground speed ....................................... 378 kts ║
-║ Highest flight (JAL518) ................................. 126,200 ft ║
-║ Fastest flight (UAE98X) .................................. 3,903 kts ║
+║ Average cruise altitude .................................. 24,090 ft ║
+║ Average ground speed ....................................... 352 kts ║
+║ Highest flight (MTN8880) ................................. 91,000 ft ║
+║ Fastest flight (RWZ901) .................................. 3,179 kts ║
 ╚══════════════════════════════════════════════════════════════════════╝
 ```
 
@@ -115,14 +115,14 @@ A cloud-native operations platform for airports. Three products, one mission:
 
 | # | Country of registration | Aircraft aloft |
 |:---:|:---|---:|
-| 1 | United States | 888 |
-| 2 | United Kingdom | 351 |
-| 3 | China | 330 |
-| 4 | Turkey | 281 |
-| 5 | Ireland | 249 |
-| 6 | Malta | 222 |
-| 7 | Germany | 202 |
-| 8 | France | 197 |
+| 1 | United States | 5,251 |
+| 2 | Canada | 414 |
+| 3 | United Kingdom | 284 |
+| 4 | Ireland | 271 |
+| 5 | Turkey | 248 |
+| 6 | Malta | 206 |
+| 7 | Germany | 181 |
+| 8 | Brazil | 160 |
 
 ### 🛫  Today's Featured Hub — `AMS` · Amsterdam Schiphol
 
@@ -130,7 +130,7 @@ A cloud-native operations platform for airports. Three products, one mission:
 
 > Hubs at this scale are exactly where AeroCloud's **Airport Operations System** and **Passenger Flow Monitoring** earn their keep — every flight here is a small symphony of stands, gates, baggage belts, immigration desks, and people.
 
-<sub>📡 Last transmission: <b>2026-12-23 09:40 UTC</b> &nbsp;·&nbsp; Source: <a href="https://opensky-network.org">OpenSky Network</a> (free, no API key) &nbsp;·&nbsp; Refreshed every 3 h by GitHub Actions.</sub>
+<sub>📡 Last transmission: <b>2026-12-23 18:47 UTC</b> &nbsp;·&nbsp; Source: <a href="https://opensky-network.org">OpenSky Network</a> (free, no API key) &nbsp;·&nbsp; Refreshed every 3 h by GitHub Actions.</sub>
 <!-- FLIGHT-DATA:END -->
 
 <details>
